@@ -12,7 +12,7 @@ ECLIPSE_DROP=R-$(ECLIPSE_RELEASE)-202611252300
 # !! REQUIRES AT LEAST JAVA 25
 ECJ_JAVA_HOME ?= $(JAVA_HOME)
 
-BND_VERSION=7.1.0
+BND_VERSION=7.4.0
 OSGI_CORE_VERSION=8.0.0
 OSGI_CMPN_VERSION=7.0.0
 OSGI_ANNOTATION_VERSION=8.1.0
@@ -211,7 +211,7 @@ prepare-sources: clean-sources download-sources
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bndlib/src/* $(BNDLIB_SRC)
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bnd.annotation/src/* $(BNDLIB_SRC)	
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bnd.util/src/* $(BNDLIB_SRC)
-	patch -p0 < bnd-remove-jdt-annotation.patch	
+	#patch -p0 < bnd-remove-jdt-annotation.patch	
 	$(RM) -rf $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)
 
 # clean up BNDLIB
