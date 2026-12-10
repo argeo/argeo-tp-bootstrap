@@ -211,7 +211,7 @@ prepare-sources: clean-sources download-sources
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bndlib/src/* $(BNDLIB_SRC)
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bnd.annotation/src/* $(BNDLIB_SRC)	
 	cp -r $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)/biz.aQute.bnd.util/src/* $(BNDLIB_SRC)
-	#patch -p0 < bnd-remove-jdt-annotation.patch	
+	patch -p0 < bnd-remove-jdt-annotation.patch	
 	$(RM) -rf $(BOOTSTRAP_BASE)/bnd-$(BND_VERSION)
 
 # clean up BNDLIB
